@@ -25,3 +25,4 @@ tools I've open-sourced from my freelance practice, and small SaaS prototypes.
 - [bastian-brand.com](https://www.bastian-brand.com) — consulting & services
 - [LinkedIn](https://linkedin.com/in/dr-bastian-brand/)
 - bb@bastian-brand.com
+
